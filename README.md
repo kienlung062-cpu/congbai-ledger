@@ -22,11 +22,18 @@ Fully offline personal finance app for Windows — no internet, no tracking, pri
 
 ## 📸 界面预览 · Screenshots
 
-![主页](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_home.png)
+![主页](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_main.jpg)
 
-![分析](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_analytics.png)
+![账单](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_ledger.jpg)
 
-![学期](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_semester.png)
+![预算目标](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_budget.jpg)
+
+![分析](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_analytics.jpg)
+
+![背景](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_backgrounds.jpg)
+
+![主题](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_themes.jpg)
+
 
 ## 🚀 下载 · Download
 

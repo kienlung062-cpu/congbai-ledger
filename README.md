@@ -1,6 +1,5 @@
 # 葱白记账本 · CongBai Ledger
 
-![banner](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/banner.png)
 
 完全离线的 Windows 个人记账软件 · 不联网 · 不上传 · 隐私至上
 

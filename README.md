@@ -1,5 +1,6 @@
 # 葱白记账本 · CongBai Ledger
 
+![banner](images/logo.png)
 
 完全离线的 Windows 个人记账软件 · 不联网 · 不上传 · 隐私至上
 
@@ -21,18 +22,11 @@ Fully offline personal finance app for Windows — no internet, no tracking, pri
 
 ## 📸 界面预览 · Screenshots
 
-![主页](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_main.jpg)
+![主页](images/screenshot_home.png)
 
-![账单](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_ledger.jpg)
+![分析](images/screenshot_analytics.jpg)
 
-![预算目标](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_budget.jpg)
-
-![分析](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_analytics.jpg)
-
-![背景](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_backgrounds.jpg)
-
-![主题](https://github.com/kienlung062-cpu/congbai-ledger/raw/main/images/screenshot_themes.jpg)
-
+![学期](images/screenshot_semester.png)
 
 ## 🚀 下载 · Download
 
@@ -55,9 +49,11 @@ This app runs fully offline. No internet, no uploads, no data collection.
 
 ## 📜 版权 · License
 
-Copyright (c) 2026 Kienlung. All rights reserved.
+Copyright © 2026 Kienlung. All rights reserved.
 
-葱白记账本为 Kienlung 开发的专有软件，受《中华人民共和国著作权法》保护。
+葱白记账本（CongBai Ledger）为 Kienlung 开发的专有软件，受《中华人民共和国著作权法》及国际版权条约保护。
+
+本仓库**未授予任何开源许可**：未经著作权人书面许可，任何人不得复制、修改、分发、再发布本仓库中的代码、素材、图标与界面预览，亦不得用于二次打包或商业用途。仅供查看作品展示与获取官方发布渠道。
 
 ## ⚠️ 免责声明 · Disclaimer
 

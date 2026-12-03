@@ -33,6 +33,7 @@ Fully offline personal finance app for Windows — no internet, no tracking, pri
 - China: [Gitee Release](https://gitee.com/kienlung062-cpu/congbai-ledger/releases) (direct exe)
 - Mirror (Baidu Netdisk): [link](https://pan.baidu.com/s/1__GiL13-seXMD3twBpufYg?pwd=r2rb) (code: r2rb)
 - International: [GitHub Releases](https://github.com/kienlung062-cpu/congbai-ledger/releases)
+- Microsoft Store: [Microsoft Store](https://apps.microsoft.com/detail/9p7vcwjp7cpf)
 
 ## 💻 Requirements
 
